@@ -1,13 +1,13 @@
 import Region from "./Region";
 
 const regiones = [
-    { id: 1, nombre: "Ruta de las Flores", descripcion: "Pueblos montanas y mas" },
-    { id: 2, nombre: "Santa Ana y Lago de Coatepeque", descripcion: "Pueblos montanas y mas" },
-    { id: 3, nombre: "Region 3", descripcion: "Pueblos montanas y mas" },
-    { id: 4, nombre: "Region 4", descripcion: "Pueblos montanas y mas" },
-    { id: 5, nombre: "Region 5", descripcion: "Pueblos montanas y mas" },
-    { id: 6, nombre: "Region 6", descripcion: "Pueblos montanas y mas" },
-    { id: 7, nombre: "Region 7", descripcion: "Pueblos montanas y mas" }
+    { id: 1, nombre: "Ruta de las Flores", descripcion: "Pueblos coloniales, clima de montaña, cascadas, murales y café de altura" },
+    { id: 2, nombre: "Santa Ana y Lago de Coatepeque", descripcion: "Imponentes volcanes, miradores panorámicos y un lago de aguas turquesa" },
+    { id: 3, nombre: "Costa del Bálsamo", descripcion: "Playas de arena volcánica, olas ideales para el surf y atardeceres frente al mar" },
+    { id: 4, nombre: "Suchitoto y el norte", descripcion: "Calles empedradas, arte, talleres de añil y formaciones naturales únicas" },
+    { id: 5, nombre: "Ruta de Paz", descripcion: "Historia, pueblos de montaña, ríos cristalinos y senderismo entre pinos" },
+    { id: 6, nombre: "San Salvador y alrededores", descripcion: "Arquitectura histórica en la capital, cultura y parques volcánicos cercanos" },
+    { id: 7, nombre: "Oriente y Golfo de Fonseca", descripcion: "Amplias playas de aguas cálidas, islas tranquilas y gastronomía costera" }
 ];
 function Regiones({ onElegirRegion }) {
     return (
